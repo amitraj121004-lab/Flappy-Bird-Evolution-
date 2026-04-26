@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Ray Tracing Trench Run</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="hud">
+    <div class="title">RAY TRACING TRENCH RUN</div>
+    <div class="stats">
+      <span id="status">Tap BOOST and steer to begin.</span>
+      <span id="score">Distance: 0m</span>
+      <span id="health">Hull: 100%</span>
+      <span id="fps">FPS: --</span>
+    </div>
+  </div>
+
+  <canvas id="view" aria-label="3D space view"></canvas>
+
+  <div id="controls" aria-label="Onscreen controls">
+    <button id="left" class="pad">◀</button>
+    <button id="boost" class="pad main">BOOST</button>
+    <button id="right" class="pad">▶</button>
+    <button id="fire" class="pad">FIRE</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
